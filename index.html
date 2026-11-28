@@ -1812,7 +1812,49 @@ footer h4{
 .loader.hidden {
     display: none !important;
 }
+
+/* ===== COMPUTER HUB MODERN DESIGN UPGRADE ===== */
+:root{--primary:#ff8a00;--primary2:#e66b00;--radius:24px;--shadow:0 24px 80px rgba(15,23,42,.13)}
+body{font-family:Inter,"Segoe UI",system-ui,sans-serif;letter-spacing:-.01em}
+::selection{background:#ff8a00;color:white}
+.btn{border-radius:14px;box-shadow:0 8px 22px rgba(12,24,42,.08)}
+.btn.primary{background:linear-gradient(135deg,#ff9b21,#f06a00);box-shadow:0 12px 30px rgba(255,138,0,.28)}
+.btn.primary:hover{background:linear-gradient(135deg,#f08a10,#d95d00)}
+.navbar{box-shadow:0 6px 30px rgba(10,20,35,.04)}
+.links a{transition:background .2s,color .2s,transform .2s}
+.links a:hover{transform:translateY(-1px)}
+.hero{padding:88px 0 72px;background:radial-gradient(circle at 8% 20%,rgba(255,138,0,.12),transparent 32%),radial-gradient(circle at 90% 10%,rgba(11,99,246,.14),transparent 30%),var(--bg)}
+.hero h1{font-weight:900;line-height:.92}
+.hero h1 span{color:#ff8a00;background:linear-gradient(90deg,#ffad37,#ff7100);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero-visual{position:relative;isolation:isolate}
+.hero-visual:before{content:"";position:absolute;inset:8% 4%;border-radius:32px;background:linear-gradient(135deg,rgba(7,17,31,.12),rgba(255,138,0,.18)),url('https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=85') center/cover;filter:saturate(1.12);z-index:-1;box-shadow:0 30px 80px rgba(7,17,31,.18)}
+.hero-card{background:linear-gradient(135deg,rgba(6,16,30,.75),rgba(10,60,140,.56));backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.28);min-height:510px}
+.hero-card:before,.hero-card:after{border-color:rgba(255,255,255,.22)}
+.hero-panel{background:rgba(4,12,25,.58);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.25)}
+.quickcard,.catcard,.prod,.service,.feature,.step,.contactcard,.contactform{border-radius:22px;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.quickcard:hover,.catcard:hover,.prod:hover,.service:hover,.feature:hover,.step:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.quickicon,.serviceicon,.cicon{background:linear-gradient(135deg,rgba(255,138,0,.16),rgba(11,99,246,.12));color:#f08a10;border:1px solid rgba(255,138,0,.08)}
+.catcard{background:linear-gradient(145deg,var(--surface),var(--surface2));min-height:210px}
+.catemoji{opacity:.28;transition:transform .3s,opacity .3s}.catcard:hover .catemoji{transform:scale(1.16) rotate(-7deg);opacity:.55}
+.filter.active,.filter:hover{background:linear-gradient(135deg,#ff9b21,#f06a00);border-color:#ff8a00}
+.product-card{border-radius:22px;overflow:hidden;background:var(--surface);border:1px solid var(--line);transition:transform .28s,box-shadow .28s}
+.product-card:hover{transform:translateY(-6px);box-shadow:0 24px 55px rgba(12,24,42,.13)}
+.product-visual{background-size:cover!important;background-position:center!important}
+.product-image-wrap{overflow:hidden;background:var(--surface2)}
+.product-image-wrap img{transition:transform .5s}.product-card:hover .product-image-wrap img{transform:scale(1.05)}
+.service{background:linear-gradient(145deg,rgba(255,255,255,.07),rgba(255,255,255,.025))}
+.aboutvisual{background:linear-gradient(135deg,rgba(7,17,31,.12),rgba(255,138,0,.14)),url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85') center/cover!important}
+.newsletterbox{background:linear-gradient(115deg,#ff920e,#f36a00 48%,#07111f);box-shadow:0 24px 60px rgba(240,106,0,.18)}
+.floatwa{box-shadow:0 14px 35px rgba(37,211,102,.4);animation:waPulse 2.6s infinite}
+@keyframes waPulse{0%,100%{box-shadow:0 14px 35px rgba(37,211,102,.36)}50%{box-shadow:0 14px 35px rgba(37,211,102,.36),0 0 0 12px rgba(37,211,102,.09)}}
+.loader{background:radial-gradient(circle at center, #112b52,#050b14 70%)}
+.loaderlogo{border-radius:26px;border:2px solid rgba(255,138,0,.45)}
+.icon,.close{transition:transform .2s,background .2s}.icon:hover,.close:hover{transform:translateY(-2px);background:rgba(255,138,0,.12)}
+@media(max-width:800px){.hero{padding-top:54px}.hero-visual:before{inset:4% 0;border-radius:24px}.hero-card{min-height:400px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
 </style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 
 <body>
